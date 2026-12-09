@@ -4,10 +4,6 @@
 
 I build machine learning systems end to end: data pipelines, model training, evaluation, and deployment. My work spans explainable ML, reinforcement learning, federated learning security, and LLM-based applications.
 
-[![Email](https://img.shields.io/badge/Email-ajayyuvaraj03%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ajayyuvaraj03@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ajay--y-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ajay-y-60aa66226)
-[![GitHub](https://img.shields.io/badge/GitHub-ajayy22-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ajayy22)
-
 ---
 
 ## ⚙️ Tech Stack
@@ -37,7 +33,3 @@ Three-layer statistical filter (direction, magnitude, temporal history) that def
 ### [Linguakids](https://github.com/ajayy22/Linguakids)
 Multilingual pronunciation-learning app for children (English, Tamil, Telugu) with NLP-based pronunciation scoring and speech recognition.
 ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Whisper](https://img.shields.io/badge/-Whisper-412991?style=flat-square&logo=openai&logoColor=white)
-
----
-
-<p align="center"><sub>Open to AI/ML Engineer, Data Scientist, and GenAI/LLM Engineer roles.</sub></p>
