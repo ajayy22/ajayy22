@@ -40,13 +40,4 @@ Multilingual pronunciation-learning app for children (English, Tamil, Telugu) wi
 
 ---
 
-## 📊 GitHub Activity
-
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ajayy22&show_icons=true&theme=default&hide_border=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ajayy22&layout=compact&langs_count=6&theme=default&hide_border=true" />
-</p>
-
----
-
 <p align="center"><sub>Open to AI/ML Engineer, Data Scientist, and GenAI/LLM Engineer roles.</sub></p>
